@@ -1,0 +1,28 @@
+---
+title: Why aren’t my ChatWisp AI surveys appearing?
+description: Troubleshoot missing or invisible ChatWisp AI widgets.
+---
+
+## Symptoms
+
+- Widget does not show on your site
+- Survey never loads
+
+## Quick Fixes
+
+<Steps>
+  <Step title="Check Install Code">
+    ````html
+    Ensure `<script src="https://cdn.techwisp.ai/widget.js">` is present before `</body>`.
+    ````
+  </Step>
+  <Step title="Widget Key Valid?">
+    Log in to TechWisp AI and verify `data-key` matches your widget key.
+  </Step>
+  <Step title="Is Page Supported?">
+    Confirm widget is enabled for this URL in dashboard settings.
+  </Step>
+  <Step title="Browser Console Errors">
+    Open browser dev tools. Look for JavaScript errors related to `techwisp.ai`.
+  </Step>
+</Steps>

@@ -1,0 +1,130 @@
+---
+title: Changelog
+description: Track the latest updates, improvements, and version history for ChatWisp AI.
+---
+
+## Recent Releases
+
+Stay informed about new features, bug fixes, and improvements in ChatWisp AI. Check this page regularly or subscribe to updates via the dashboard at [https://chatwisp.ai/login](https://chatwisp.ai/login).
+
+<Callout kind="info">
+  Upgrade to the latest version automatically through your dashboard. Back up your forms before major releases.
+</Callout>
+
+<Update label="2024-12-05" description="v1.3.0" tags={["feature", "improvement"]}>
+
+## New Features
+
+- Added voice probing: AI now dynamically follows up on spoken responses for deeper insights.
+- Introduced emotion-aware analysis: Detect sentiment in responses and flag high-engagement moments.
+- Server-side key storage: All form keys now encrypted and stored securely on our servers.
+
+## Improvements
+
+- Enhanced adaptive routing: Conversations adapt 30% faster based on user intent.
+- Better multi-language support: Added Spanish and French for voice interactions.
+
+## Bug Fixes
+
+- Fixed occasional audio lag in voice mode during high-traffic sessions.
+- Resolved form export issues with large response datasets.
+
+</Update>
+
+<Update label="2024-11-20" description="v1.2.0" tags={["feature", "bugfix"]}>
+
+## New Features
+
+- Author with AI agent: Describe your survey goals, and the Form Architect generates adaptive forms.
+- Real-time collaboration: Share live forms with team members for instant edits.
+
+## Improvements
+
+- Dial control UI: Fine-tune AI conversation depth with an intuitive slider.
+
+## Bug Fixes
+
+- Patched non-linear pathing errors in complex branching logic.
+- Improved mobile voice input stability on iOS devices.
+
+</Update>
+
+<Update label="2024-11-01" description="v1.1.0" tags={["breaking", "feature"]}>
+
+## Breaking Changes
+
+- Updated API endpoints: `/v1/forms` now requires `form-id` parameter instead of `slug`.
+
+## New Features
+
+- Voice mode launch: Full conversational surveys via speech input and output.
+- Embedded chat widgets: Integrate adaptive forms into your website seamlessly.
+
+## Bug Fixes
+
+- Fixed authentication flow for OAuth integrations.
+- Optimized response capture to handle up to 10x more concurrent users.
+
+</Update>
+
+## Upcoming Roadmap
+
+Track planned features and improvements in our public roadmap.
+
+<Board title="Q1 2025 Roadmap">
+  <BoardColumn title="Planned" color="0" icon="calendar">
+    <BoardCard
+      title="Webhook Integrations"
+      description="Send real-time response notifications to your tools"
+      icon="zap"
+      dueDate="2025-01-15"
+    />
+    <BoardCard
+      title="Analytics Dashboard"
+      description="Visualize response trends and AI insights"
+      icon="bar-chart-3"
+    />
+  </BoardColumn>
+  <BoardColumn title="In Progress" color="1" icon="loader-2">
+    <BoardCard
+      title="Custom AI Prompts"
+      description="Tailor conversation styles per form"
+      icon="wand-2"
+      author="Engineering Team"
+    />
+  </BoardColumn>
+  <BoardColumn title="Completed" color="2" icon="check-circle">
+    <BoardCard
+      title="Multi-agent Pipeline"
+      description="Author, conduct, and analyze with specialized agents"
+      createdAt="2024-12-05"
+    />
+  </BoardColumn>
+</Board>
+
+## Upgrade Guide
+
+<Steps>
+  <Step title="Check Current Version" icon="info">
+    Log in to your dashboard and navigate to Settings > Version.
+  </Step>
+  <Step title="Review Changes" icon="book-open">
+    Read release notes here for any breaking changes.
+  </Step>
+  <Step title="Update Forms" icon="refresh-cw">
+    Test your forms in preview mode after upgrading.
+  </Step>
+</Steps>
+
+<Columns cols={2}>
+  <Card title="GitHub Releases" icon="github" href="https://github.com/chatwisp/releases" target="_blank">
+    Full release notes and download links.
+  </Card>
+  <Card title="Status Page" icon="activity" href="https://status.chatwisp.ai">
+    Live system status and incident history.
+  </Card>
+</Columns>
+
+<Callout kind="tip">
+  This changelog serves as a starter template. Customize it with your actual release history and integrate with your CI/CD pipeline for automatic updates.
+</Callout>

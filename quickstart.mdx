@@ -1,0 +1,131 @@
+---
+title: Quickstart: Create Your First Survey
+description: Step-by-step guide to signing up, accessing the demo, and creating your first AI-powered survey in minutes.
+---
+
+## Prerequisites
+
+Before starting, ensure you have:
+
+<Callout kind="info">
+
+- A modern web browser like Chrome, Firefox, or Safari
+- An internet connection for accessing ChatWisp AI
+- No prior account needed for the live demo
+
+</Callout>
+
+## Sign Up and Log In
+
+Create your ChatWisp account to unlock full features like custom surveys and analytics.
+
+<Steps>
+  <Step title="Visit ChatWisp" icon="globe">
+    Go to [chatwisp.ai](https://chatwisp.ai) and click **Sign in** or **Start a form**.
+  </Step>
+  <Step title="Create Account" icon="user-plus">
+    Enter your email and password, or sign up with Google. Verify your email if prompted.
+  </Step>
+  <Step title="Log In" icon="log-in">
+    Return to the dashboard at [chatwisp.ai/login](https://chatwisp.ai/login).
+  </Step>
+</Steps>
+
+## Try the Live Demo
+
+Experience ChatWisp's adaptive conversations without signing up. This demo takes about 2 minutes.
+
+<Tabs>
+  <Tab title="Voice Demo" icon="mic">
+    Visit the [live voice demo](https://chatwisp.ai/f/NjnbSapP9H). Speak your answers—ChatWisp listens, probes deeper, and adapts in real time.
+    
+    <Callout kind="tip">
+      Grant microphone access for the best experience.
+    </Callout>
+  </Tab>
+  <Tab title="Chat Demo" icon="message-circle">
+    Use the [chat demo](https://chatwisp.ai/f/NjnbSapP9H). Type responses to see non-linear, emotion-aware questioning.
+    
+    Key features:
+    
+    - AI decides the next question
+    - Captures structured data + raw responses
+    - Server-side key storage for privacy
+  </Tab>
+</Tabs>
+
+## Create Your First AI-Powered Survey
+
+Generate a survey by describing what you want to learn. ChatWisp's AI authors it instantly.
+
+<Steps>
+  <Step title="Describe Your Survey" icon="edit-3">
+    In the dashboard, type a prompt like: `"Create a customer satisfaction survey for e-commerce with ratings and open feedback."`
+  </Step>
+  <Step title="Generate and Review" icon="zap">
+    Click **Generate**. Wispy, the Form Architect, builds an adaptive form. Edit questions or structure as needed.
+  </Step>
+  <Step title="Test the Conversation" icon="play-circle">
+    Preview in voice or chat mode. Simulate responses to ensure adaptive probing works.
+    
+````html
+<iframe src="https://chatwisp.ai/f/YOUR_FORM_ID" width="100%" height="600" frameborder="0"></iframe>
+````
+  </Step>
+</Steps>
+
+<Callout kind="success">
+  Your survey is live! Share the embed link or code anywhere.
+</Callout>
+
+## Embed on Your Site
+
+Add your survey to websites or apps with simple embed code.
+
+<CodeGroup tabs="HTML,JavaScript">
+```html
+<iframe 
+  src="https://chatwisp.ai/f/YOUR_FORM_ID" 
+  width="100%" 
+  height="600px" 
+  frameborder="0"
+  title="ChatWisp Survey">
+</iframe>
+```
+
+```javascript
+const surveyId = 'YOUR_FORM_ID';
+const embed = document.createElement('iframe');
+embed.src = `https://chatwisp.ai/f/${surveyId}`;
+embed.width = '100%';
+embed.height = '600px';
+embed.frameBorder = '0';
+document.getElementById('survey-container').appendChild(embed);
+```
+</CodeGroup>
+
+## Next Steps
+
+<Columns cols={2}>
+  <Card title="Authentication" icon="shield" href="/authentication">
+    Secure your surveys with API keys and user sessions.
+  </Card>
+  <Card title="Advanced Guides" icon="book-open" href="/guides" horizontal>
+    Explore adaptive logic, voice features, and analytics.
+  </Card>
+  <Card title="Configuration" icon="settings" href="/configuration">
+    Customize agents, emotions, and data export.
+  </Card>
+  <Card title="Changelog" icon="git-branch" href="/changelog">
+    Stay updated with the latest releases.
+  </Card>
+</Columns>
+
+```mermaid
+graph TD
+    A[Describe Goal] --> B[AI Generates Form]
+    B --> C[Test Conversation]
+    C --> D[Embed & Share]
+    D --> E[Collect Responses]
+    E --> F[Analyze Insights]
+```
